@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Design Thinking – Teng Jing Yi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="JY_new_logo.png" alt="Jing Yi Logo" style="height:42px; width:42px; border-radius:50%; object-fit:cover;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="design-thinking.html">Design Thinking</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PART 1: TITLE & DESCRIPTION -->
+<section class="dt-hero">
+  <div class="container text-center">
+    <p class="dt-eyebrow">Case Study</p>
+    <h1 class="dt-title">Design Thinking Process</h1>
+    <p class="dt-desc">How I applied the five-stage design thinking framework to redesign my portfolio website from scratch — replacing my old Wix site with a fully custom, human-centred experience built with Bootstrap 5.</p>
+    <div class="dt-stages-strip">
+      <span class="dt-stage-pill">01 Empathise</span>
+      <span class="dt-stage-pill">02 Define</span>
+      <span class="dt-stage-pill">03 Ideate</span>
+      <span class="dt-stage-pill">04 Prototype</span>
+      <span class="dt-stage-pill">05 Test</span>
+    </div>
+  </div>
+</section>
+
+<!-- PART 2: ALTERNATING STAGES -->
+
+<!-- STAGE 1: EMPATHISE — image left -->
+<section class="dt-alt-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <img src="empathise_thumbnails.png" alt="Empathise stage — competitor analysis and research" class="dt-stage-img mb-3"/>
+        <p class="dt-body" style="font-size:.85rem; color:#8a7060; margin-bottom:.75rem;">Referenced portfolios:</p>
+        <div class="ref-cards-grid">
+          <a href="https://taamannae.dev/" target="_blank" class="ref-card">
+            <div class="ref-card-name">Taamannae</div>
+            <div class="ref-card-role">Product Designer</div>
+            <div class="ref-card-note">Clean minimal layout, strong personality in copy</div>
+          </a>
+          <a href="https://brianlovin.com/" target="_blank" class="ref-card">
+            <div class="ref-card-name">Brian Lovin</div>
+            <div class="ref-card-role">Software Designer · Notion</div>
+            <div class="ref-card-note">Content-rich yet scannable, excellent navigation</div>
+          </a>
+          <a href="https://www.jonnyczar.com/" target="_blank" class="ref-card">
+            <div class="ref-card-name">Jonny Czar</div>
+            <div class="ref-card-role">Product Design Manager · Atolls</div>
+            <div class="ref-card-note">Bold typography hierarchy, 19 years experience on display</div>
+          </a>
+          <a href="https://abdussalam.pk/#collaboration" target="_blank" class="ref-card">
+            <div class="ref-card-name">Abdus Salam</div>
+            <div class="ref-card-role">Sr. Product Designer · Meta FinTech</div>
+            <div class="ref-card-note">Clear leadership & work categorisation</div>
+          </a>
+          <a href="https://aashreysharma.com/" target="_blank" class="ref-card ref-card-wide">
+            <div class="ref-card-name">Aashrey Sharma</div>
+            <div class="ref-card-role">UX Designer · Epic Games (Fortnite)</div>
+            <div class="ref-card-note">Speaker & builder — personality beyond just a portfolio</div>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <span class="dt-pill">Stage 01</span>
+        <h2 class="dt-stage-title">Empathise</h2>
+        <div class="divider-left"></div>
+        <p class="dt-body">I began by researching my <strong>target audience</strong>: HR managers, creative directors, and recruiters who review dozens of portfolios daily. To understand their needs, I studied five portfolio sites by working professionals in the tech and design industry, reviewed job postings in digital media and UX design roles, and had informal conversations with classmates who had internship experience.</p>
+        <p class="dt-body mt-3"><strong>Key insights drawn from the references:</strong> Recruiters want to see personality within the first 10 seconds. Clear navigation categories (Work, About, Contact) reduce cognitive load. Bold typographic hierarchy helps scanners find what they need fast. Personality beyond just work samples — writing, talks, open-source contributions — builds trust with senior hiring managers.</p>
+        <p class="dt-body mt-3"><strong>Gap identified:</strong> My old Wix site had none of these qualities — no clear flow, no personality, and poor mobile support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAGE 2: DEFINE — image right -->
+<section class="dt-alt-section dt-alt-shaded">
+  <div class="container">
+    <div class="row align-items-center g-5 flex-lg-row-reverse">
+      <div class="col-lg-6">
+        <a href="User_flow_horizontal.png" target="_blank" title="Click to view full size">
+          <img src="User_flow_horizontal.png" alt="User flow diagram for portfolio website" class="dt-stage-img dt-img-clickable"/>
+        </a>
+        <p class="dt-img-hint">🔍 Click to view full size</p>
+      </div>
+      <div class="col-lg-6">
+        <span class="dt-pill">Stage 02</span>
+        <h2 class="dt-stage-title">Define</h2>
+        <div class="divider-left"></div>
+        <p class="dt-body"><strong>Problem Statement:</strong> "A junior digital media designer needs a portfolio website that communicates personality, technical skill, and professionalism within seconds — and works beautifully on any device — so that recruiters feel confident reaching out for an interview."</p>
+        <p class="dt-body mt-3"><strong>User Goals:</strong> Quickly understand who Jing Yi is and what she does. View concrete examples of her design process. Contact her with minimal friction and book a preferred interview time slot directly.</p>
+        <p class="dt-body mt-3"><strong>User Flow:</strong> Based on the flow diagram above, the journey moves from entering the homepage, scanning and navigating to sub-pages (About Me or Design Thinking), then proceeding to the Contact page to fill in the interview booking form and receive confirmation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAGE 3: IDEATE — image left -->
+<section class="dt-alt-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <img src="ideate_thumbnails.png" alt="Ideation — mood board and sketches" class="dt-stage-img"/>
+      </div>
+      <div class="col-lg-6">
+        <span class="dt-pill">Stage 03</span>
+        <h2 class="dt-stage-title">Ideate</h2>
+        <div class="divider-left"></div>
+        <p class="dt-body">I used a <strong>"How Might We"</strong> exercise to generate directions: How might we make the hero section memorable without being distracting? How might we show the design process without overwhelming users with text? How might we use colour to convey warmth and creativity at the same time?</p>
+        <p class="dt-body mt-3">Three layout directions were explored: (A) Single-scroll storytelling, (B) Grid-based portfolio gallery, (C) Multi-page narrative journey. Option C was chosen as it allows depth on each topic while keeping individual pages focused and scannable.</p>
+        <p class="dt-body mt-3"><strong>Mood board:</strong> Earthy tones — terracotta, bark, moss — clean Nunito sans-serif typography, generous whitespace, and organic textures inspired by craft studios and artisan brand identities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAGE 4: PROTOTYPE — image right -->
+<section class="dt-alt-section dt-alt-shaded">
+  <div class="container">
+    <div class="row align-items-center g-5 flex-lg-row-reverse">
+      <div class="col-lg-6">
+        <div class="dt-wireframe-grid">
+          <img src="Homepage_Wireframe.png" alt="Homepage wireframe" class="dt-wire-img"/>
+          <img src="ProcessPage_Wireframe.png" alt="Process page wireframe" class="dt-wire-img"/>
+          <img src="Aboutpage_Wireframe.png" alt="About me wireframe" class="dt-wire-img"/>
+          <img src="ContactPage_Wireframe.png" alt="Contact page wireframe" class="dt-wire-img"/>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <span class="dt-pill">Stage 04</span>
+        <h2 class="dt-stage-title">Prototype</h2>
+        <div class="divider-left"></div>
+        <p class="dt-body">I first sketched low-fidelity wireframes on paper for all four pages — Homepage, Design Thinking, About Me, and Contact — then built a high-fidelity prototype using <strong>Bootstrap 5</strong> as the CSS framework for a responsive grid layout.</p>
+        <p class="dt-body mt-3"><strong>Key prototyping decisions:</strong></p>
+        <ul class="dt-list">
+          <li>CSS custom properties (variables) for consistent colour theming across all pages</li>
+          <li>Bootstrap's 12-column grid for three breakpoints: mobile, tablet, and desktop</li>
+          <li>Sticky navigation for persistent wayfinding</li>
+          <li>Auto-scroll snap function triggered by user scroll for guided page flow</li>
+          <li>Collapsible hamburger navbar for mobile viewports</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAGE 5: TEST — image left -->
+<section class="dt-alt-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <img src="Webdesign_thumbnail.png" alt="Final portfolio website" class="dt-stage-img"/>
+      </div>
+      <div class="col-lg-6">
+        <span class="dt-pill">Stage 05</span>
+        <h2 class="dt-stage-title">Test</h2>
+        <div class="divider-left"></div>
+        <p class="dt-body">Testing was conducted by resizing the browser across the three required breakpoints (&lt;576px, 576–992px, ≥992px) and asking two peers to complete the task: "Find Jing Yi's contact page and submit the interview booking form."</p>
+        <p class="dt-body mt-3"><strong>Findings and iterations:</strong></p>
+        <ul class="dt-list">
+          <li>Navigation link spacing was too tight on tablet viewports → increased padding</li>
+          <li>The hero CTA was easy to miss on first scroll → added auto-scroll to guide users</li>
+          <li>Contact form labels were unclear → added descriptive placeholder text to all fields</li>
+          <li>The time slot selector lacked visual grouping → styled as pill buttons with selected state</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PART 3: JAKOB'S 10 HEURISTICS -->
+<section class="dt-heuristics">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="dt-eyebrow">Usability</p>
+      <h2 class="dt-section-title">Jakob's 10 Usability Heuristics</h2>
+      <p class="dt-section-sub">How this portfolio site applies Nielsen's 10 heuristics for interaction design.</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#1</div><h6>Visibility of System Status</h6><p>Active navbar links are highlighted in clay colour so users always know which page they are on. Hover states on buttons, cards, and project thumbnails give immediate visual feedback.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#2</div><h6>Match Between System & Real World</h6><p>Language throughout the site is plain and conversational — "Nice to meet you," "Book an Interview," "Discover My Work" — mirroring how a real professional introduction would feel.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#3</div><h6>User Control & Freedom</h6><p>The sticky navbar is always accessible on every page, allowing users to navigate freely at any point without needing to use the browser's back button.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#4</div><h6>Consistency & Standards</h6><p>Colour palette, Nunito typography, spacing, and component styles are consistent across all four pages through shared CSS custom properties and Bootstrap utility classes.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#5</div><h6>Error Prevention</h6><p>The interview booking form uses client-side validation on all required fields, an email format check, and visual time slot buttons to prevent incomplete or ambiguous submissions.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#6</div><h6>Recognition Rather Than Recall</h6><p>Section headings, icons, and the project card thumbnail on the homepage reduce the need for users to remember where content lives across pages.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#7</div><h6>Flexibility & Efficiency of Use</h6><p>Experienced users can jump directly to any page via the navbar. First-time visitors are guided by the "Discover My Work" CTA and auto-scroll snap function.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#8</div><h6>Aesthetic & Minimalist Design</h6><p>Each section is focused on one message. Earthy tones and generous whitespace create warmth without visual clutter or cognitive overload.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#9</div><h6>Help Users Recognise & Recover from Errors</h6><p>Form validation messages clearly describe what is missing — for example, "Please enter a valid email address" — rather than showing a generic error alert.</p></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="h-card"><div class="h-num">#10</div><h6>Help & Documentation</h6><p>Every section is self-explanatory with clear contextual labels. Placeholder text in the contact form guides users on what to enter in each field.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PART 4: BEFORE & AFTER -->
+<section class="dt-before-after">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="dt-eyebrow">Comparison</p>
+      <h2 class="dt-section-title">Before & After</h2>
+      <p class="dt-section-sub">A side-by-side comparison with my old Wix portfolio, showing how the redesign improved clarity, usability, and visual identity.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="ba-card">
+          <a href="https://jingyi13.wixsite.com/website" target="_blank" title="Visit old Wix portfolio">
+            <div class="ba-img-placeholder ba-before" style="padding:0; position:relative;">
+              <img src="old_website_ss.png" alt="Old Wix portfolio website" style="width:100%; height:100%; object-fit:cover; border-radius:6px 6px 0 0;"/>
+              <div class="ba-overlay">↗ Visit Old Site</div>
+            </div>
+          </a>
+          <div class="ba-label">Before — Wix Portfolio</div>
+          <p class="ba-desc">Built on Wix with a space-themed background, generic script fonts, and minimal structure. No clear user flow, no mobile optimisation, and no design rationale behind the layout choices.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="ba-card">
+          <div class="ba-img-placeholder ba-after" style="padding:0;">
+            <img src="Webdesign_thumbnail.png" alt="New custom portfolio website" style="width:100%; height:100%; object-fit:cover; border-radius:6px 6px 0 0;"/>
+          </div>
+          <div class="ba-label ba-label-after">After — Custom Bootstrap Portfolio</div>
+          <p class="ba-desc">Redesigned from scratch with a cohesive earthy colour system, Nunito sans-serif typography, a mobile-first Bootstrap grid, auto-scroll navigation, and a clear four-page narrative journey built around the user's needs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Teng Jing Yi · <a href="contact.html">Contact Me</a></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
